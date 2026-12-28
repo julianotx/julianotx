@@ -1,11 +1,11 @@
 {
   "user": "julianotx",
-  "updated_at": "2026-12-27T13:30:38.049710+00:00",
-  "total_days": 365,
+  "updated_at": "2026-12-28T16:52:49.498724+00:00",
+  "total_days": 366,
   "stats": {
-    "total": 1648,
-    "current_streak": 36,
-    "longest_streak": 36,
+    "total": 1653,
+    "current_streak": 38,
+    "longest_streak": 38,
     "best_day": {
       "date": "2026-08-20",
       "count": 98
@@ -23,7 +23,7 @@
       "2026-09": 174,
       "2026-10": 64,
       "2026-11": 118,
-      "2026-12": 305
+      "2026-12": 310
     }
   },
   "days": [
@@ -1849,8 +1849,13 @@
     },
     {
       "date": "2026-12-27",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-28",
+      "count": 4,
+      "level": 1
     }
   ]
 }
